@@ -13,5 +13,6 @@ struct ImageConverterApp: App {
         WindowGroup {
             ContentView()
         }
+        .defaultSize(width: 900, height: 550)
     }
 }
